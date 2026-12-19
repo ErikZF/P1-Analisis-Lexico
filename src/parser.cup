@@ -1,0 +1,40 @@
+// Catalogo de tokens del lenguaje descrito en el Anexo I.
+// El valor de cada terminal es su lexema original.
+
+// Declaraciones y funciones.
+terminal String GLOB, LOC, GIFT, COAL, NAVIDAD;
+
+// Estructuras de control.
+terminal String IF, ELIF, ELSE, LOOP, EXIT, WHEN, END, SWITCH;
+terminal String BREAK, RETURN;
+
+// Entrada y salida.
+terminal String GET, SHOW;
+
+// Tipos de datos.
+terminal String TIPO_ENTERO, TIPO_FLOTANTE, TIPO_BOOLEANO;
+terminal String TIPO_CARACTER, TIPO_CADENA;
+
+// Identificadores y literales.
+terminal String IDENTIFICADOR;
+terminal String LITERAL_ENTERO, LITERAL_FLOTANTE, LITERAL_BOOLEANO;
+terminal String LITERAL_CARACTER, LITERAL_CADENA;
+
+// Operadores aritmeticos y de asignacion.
+terminal String SUMA, RESTA, MULTIPLICACION, DIVISION, DIVISION_ENTERA;
+terminal String MODULO, POTENCIA, INCREMENTO, DECREMENTO, ASIGNACION;
+
+// Operadores relacionales.
+terminal String MENOR, MENOR_IGUAL, MAYOR, MAYOR_IGUAL, IGUAL, DIFERENTE;
+
+// Operadores logicos.
+terminal String CONJUNCION, DISYUNCION, NEGACION;
+
+// Agrupadores y delimitadores.
+terminal String BLOQUE_ABRE, BLOQUE_CIERRA;
+terminal String PARENTESIS_ABRE, PARENTESIS_CIERRA;
+terminal String CORCHETE_ABRE, CORCHETE_CIERRA;
+terminal String FIN_EXPRESION, COMA;
+
+// Los lexemas pendientes de confirmar se definiran en el scanner.
+// Los espacios y comentarios se consumiran en JFlex.
