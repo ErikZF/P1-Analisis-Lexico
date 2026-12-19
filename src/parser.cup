@@ -38,3 +38,9 @@ terminal FIN_EXPRESION, COMA;
 
 // Los lexemas pendientes de confirmar se definiran en el scanner.
 // Los espacios y comentarios se consumiran en JFlex.
+
+// Produccion vacia para generar las clases de CUP en la fase lexica.
+non terminal Object inicio;
+start with inicio;
+
+inicio ::= ;
