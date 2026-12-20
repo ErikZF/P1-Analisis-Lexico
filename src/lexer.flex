@@ -86,6 +86,31 @@ CHAR = \' ( [^\'\\\r\n] | \\[ntr\'\"\\] ) \'
 // si llega por ejemplo un lexema reservada este forma un token de tipo ID
 <YYINITIAL>    {IDENTIFICADOR}    { return crearToken(sym.IDENTIFICADOR); }
 
+// Operadores aritmeticos
+// Los operadores de dos caracteres se reconocen como un solo token.
+<YYINITIAL> "++"            { return crearToken(sym.INCREMENTO); }
+<YYINITIAL> "--"            { return crearToken(sym.DECREMENTO); }
+<YYINITIAL> "//"            { return crearToken(sym.DIVISION_ENTERA); }
+<YYINITIAL> "+"             { return crearToken(sym.SUMA); }
+<YYINITIAL> "-"             { return crearToken(sym.RESTA); }
+<YYINITIAL> "*"             { return crearToken(sym.MULTIPLICACION); }
+<YYINITIAL> "/"             { return crearToken(sym.DIVISION); }
+
+// Operadores relacionales (simbolos convencionales por confirmar)
+<YYINITIAL> "<="            { return crearToken(sym.MENOR_IGUAL); }
+<YYINITIAL> ">="            { return crearToken(sym.MAYOR_IGUAL); }
+<YYINITIAL> "=="            { return crearToken(sym.IGUAL); }
+<YYINITIAL> "!="            { return crearToken(sym.DIFERENTE); }
+<YYINITIAL> "<"             { return crearToken(sym.MENOR); }
+<YYINITIAL> ">"             { return crearToken(sym.MAYOR); }
+
+// Operadores logicos
+<YYINITIAL> "λ"             { return crearToken(sym.CONJUNCION); }
+<YYINITIAL> "θ"             { return crearToken(sym.DISYUNCION); }
+<YYINITIAL> "Σ"             { return crearToken(sym.NEGACION); }
+
+// Asignacion
+<YYINITIAL> "Ͱ"             { return crearToken(sym.ASIGNACION); }
 
 
 <YYINITIAL> "»"             { return crearToken(sym.FIN_EXPRESION); }
