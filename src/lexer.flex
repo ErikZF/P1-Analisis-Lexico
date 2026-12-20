@@ -1,38 +1,100 @@
 import java_cup.runtime.Symbol;
-
+// Objectivos:
 // Para generar el Lexer desde la raiz del proyecto:
 // java -jar lib/jflex-full-1.9.1.jar --encoding UTF-8 -d generated src/lexer.flex
 // Desde Main se crea un Lexer con un Reader y se llama a next_token() hasta sym.EOF.
 // Cada Symbol contiene el tipo (sym), el lexema (value), la linea (left) y la columna (right).
+// Entradas: flujo de caracteres. 
+// Salidas: Objectos Symbol (tipo, linea, columna, lexema).
+// Restricciones: Solo reconoce los tokens del Anexo 1.
 
 %%
 
 %public
 %class Lexer
 %cup
-%unicode
+%unicode 
 %line
 %column
 
-%{
+%{  
+    // Es un metodo para crear un Symbol (o token)
     // Las posiciones empiezan en 1 para el archivo de salida.
     private Symbol crearToken(int tipo) {
         return new Symbol(tipo, yyline + 1, yycolumn + 1, yytext());
     }
 %}
 
-Espacios = [ \t\r\n]+
+
+FIN_LINEA = \r|\n|\r\n
+ESPACIOS = {FIN_LINEA} | [ \t\f]
+
+// Patrones para enteros Y flotantes:
+ENTERO = 0 | [1-9][0-9]*
+FLOTANTE = 0\.0 | (0 | [1-9][0-9]*) \. [0-9]* [1-9]
+
+// Identificador:
+IDENTIFICADOR = [a-zA-Z_][a-zA-Z0-9_]*
+
+// Patron para Literal Char (tiene que ir entre '' )
+CHAR = \' ( [^\'\\\r\n] | \\[ntr\'\"\\] ) \'
+
+
 
 %%
+// Seccion de Reglas lexicas
 
-// Ejemplo de una regla; aqui se agregaran los demas tokens.
-"»"             { return crearToken(sym.FIN_EXPRESION); }
+// Parabras reservadas 
+<YYINITIAL> "glob"          { return crearToken(sym.GLOB); }
+<YYINITIAL> "loc"           { return crearToken(sym.LOC); }
+<YYINITIAL> "gift"          { return crearToken(sym.GIFT); }
+<YYINITIAL> "coal"          { return crearToken(sym.COAL); }
+<YYINITIAL> "navidad"          { return crearToken(sym.NAVIDAD); }
+
+<YYINITIAL> "if"          { return crearToken(sym.IF); }
+<YYINITIAL> "elif"         { return crearToken(sym.ELIF); }
+<YYINITIAL> "else"         { return crearToken(sym.ELSE); }
+<YYINITIAL> "loop"         { return crearToken(sym.LOOP); }
+<YYINITIAL> "exit"         { return crearToken(sym.EXIT); }
+<YYINITIAL> "when"         { return crearToken(sym.WHEN); }
+<YYINITIAL> "end"          { return crearToken(sym.END); }
+<YYINITIAL> "switch"       { return crearToken(sym.SWITCH); }
+<YYINITIAL> "break"        { return crearToken(sym.BREAK); }
+<YYINITIAL> "return"       { return crearToken(sym.RETURN); }
+
+<YYINITIAL>"get"           { return crearToken(sym.GET); }
+<YYINITIAL> "show"         { return crearToken(sym.SHOW); }
+
+<YYINITIAL>"pot"           { return crearToken(sym.POTENCIA); }
+<YYINITIAL>"mod"           { return crearToken(sym.MODULO); }
+
+// Tipos de datos 
+<YYINITIAL> "int"              { return crearToken(sym.TIPO_ENTERO); }
+<YYINITIAL> "float"            { return crearToken(sym.TIPO_FLOTANTE); }
+<YYINITIAL> "bool"             { return crearToken(sym.TIPO_BOOLEANO); }
+<YYINITIAL> "char"             { return crearToken(sym.TIPO_CARACTER); }
+<YYINITIAL> "string"           { return crearToken(sym.TIPO_CADENA); }
+
+// Literales 
+<YYINITIAL> "true" | "false"   { return crearToken(sym.LITERAL_BOOLEANO); }
+<YYINITIAL> {FLOTANTE}         { return crearToken(sym.LITERAL_FLOTANTE); }
+<YYINITIAL> {ENTERO}           { return crearToken(sym.LITERAL_ENTERO); }
+<YYINITIAL> {CHAR}             { return crearToken(sym.LITERAL_CARACTER); }
+
+// Identificadores 
+// después de reservadas, tipos y bool porque 
+// si llega por ejemplo un lexema reservada este forma un token de tipo ID
+<YYINITIAL>    {IDENTIFICADOR}    { return crearToken(sym.IDENTIFICADOR); }
+
+
+
+<YYINITIAL> "»"             { return crearToken(sym.FIN_EXPRESION); }
 
 // Ignorar espacios y saltos de linea.
-{Espacios}       { /* Omitir. */ }
+<YYINITIAL> {ESPACIOS}       { /* Omitir. */ }
 
 // Fin del archivo.
-<<EOF>>          { return crearToken(sym.EOF); }
+<YYINITIAL> <<EOF>>          { return crearToken(sym.EOF); }
 
 // Pendiente: implementar el manejo de errores y el modo panico.
 [^]              { throw new IllegalArgumentException("Caracter no reconocido: " + yytext()); }
