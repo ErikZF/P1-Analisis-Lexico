@@ -29,6 +29,9 @@ import java_cup.runtime.Symbol;
 FIN_LINEA = \r|\n|\r\n
 ESPACIOS = {FIN_LINEA} | [ \t\f]
 
+// Patron para comentario de una linea (inicia con |)
+COMENTARIO_LINEA = "|" [^\r\n]*
+
 // Patrones para enteros Y flotantes:
 ENTERO = 0 | [1-9][0-9]*
 FLOTANTE = 0\.0 | (0 | [1-9][0-9]*) \. [0-9]* [1-9]
@@ -121,6 +124,9 @@ CHAR = \' ( [^\'\\\r\n] | \\[ntr\'\"\\] ) \'
 <YYINITIAL> "ʅ"             { return crearToken(sym.CORCHETE_CIERRA); }
 <YYINITIAL> "»"             { return crearToken(sym.FIN_EXPRESION); }
 <YYINITIAL> ","             { return crearToken(sym.COMA); }
+
+// Ignorar comentarios de una linea hasta el salto de linea o fin del archivo.
+<YYINITIAL> {COMENTARIO_LINEA} { /* Omitir. */ }
 
 // Ignorar espacios y saltos de linea.
 <YYINITIAL> {ESPACIOS}       { /* Omitir. */ }
