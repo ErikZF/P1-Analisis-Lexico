@@ -29,6 +29,9 @@ import java_cup.runtime.Symbol;
 FIN_LINEA = \r|\n|\r\n
 ESPACIOS = {FIN_LINEA} | [ \t\f]
 
+// Patron para comentario de una linea (inicia con |)
+COMENTARIO_LINEA = "|" [^\r\n]*
+
 // Patrones para enteros Y flotantes:
 ENTERO = 0 | [1-9][0-9]*
 FLOTANTE = 0\.0 | (0 | [1-9][0-9]*) \. [0-9]* [1-9]
@@ -86,9 +89,44 @@ CHAR = \' ( [^\'\\\r\n] | \\[ntr\'\"\\] ) \'
 // si llega por ejemplo un lexema reservada este forma un token de tipo ID
 <YYINITIAL>    {IDENTIFICADOR}    { return crearToken(sym.IDENTIFICADOR); }
 
+// Operadores aritmeticos
+// Los operadores de dos caracteres se reconocen como un solo token.
+<YYINITIAL> "++"            { return crearToken(sym.INCREMENTO); }
+<YYINITIAL> "--"            { return crearToken(sym.DECREMENTO); }
+<YYINITIAL> "//"            { return crearToken(sym.DIVISION_ENTERA); }
+<YYINITIAL> "+"             { return crearToken(sym.SUMA); }
+<YYINITIAL> "-"             { return crearToken(sym.RESTA); }
+<YYINITIAL> "*"             { return crearToken(sym.MULTIPLICACION); }
+<YYINITIAL> "/"             { return crearToken(sym.DIVISION); }
 
+// Operadores relacionales
+<YYINITIAL> "<="            { return crearToken(sym.MENOR_IGUAL); }
+<YYINITIAL> ">="            { return crearToken(sym.MAYOR_IGUAL); }
+<YYINITIAL> "=="            { return crearToken(sym.IGUAL); }
+<YYINITIAL> "!="            { return crearToken(sym.DIFERENTE); }
+<YYINITIAL> "<"             { return crearToken(sym.MENOR); }
+<YYINITIAL> ">"             { return crearToken(sym.MAYOR); }
 
+// Operadores logicos
+<YYINITIAL> "λ"             { return crearToken(sym.CONJUNCION); }
+<YYINITIAL> "θ"             { return crearToken(sym.DISYUNCION); }
+<YYINITIAL> "Σ"             { return crearToken(sym.NEGACION); }
+
+// Asignacion
+<YYINITIAL> "Ͱ"             { return crearToken(sym.ASIGNACION); }
+
+// Agrupadores y delimitadores
+<YYINITIAL> "є"             { return crearToken(sym.PARENTESIS_ABRE); }
+<YYINITIAL> "э"             { return crearToken(sym.PARENTESIS_CIERRA); }
+<YYINITIAL> "¿"             { return crearToken(sym.BLOQUE_ABRE); }
+<YYINITIAL> "?"             { return crearToken(sym.BLOQUE_CIERRA); }
+<YYINITIAL> "ʃ"             { return crearToken(sym.CORCHETE_ABRE); }
+<YYINITIAL> "ʅ"             { return crearToken(sym.CORCHETE_CIERRA); }
 <YYINITIAL> "»"             { return crearToken(sym.FIN_EXPRESION); }
+<YYINITIAL> ","             { return crearToken(sym.COMA); }
+
+// Ignorar comentarios de una linea hasta el salto de linea o fin del archivo.
+<YYINITIAL> {COMENTARIO_LINEA} { /* Omitir. */ }
 
 // Ignorar espacios y saltos de linea.
 <YYINITIAL> {ESPACIOS}       { /* Omitir. */ }
