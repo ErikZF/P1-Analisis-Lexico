@@ -96,7 +96,7 @@ CHAR = \' ( [^\'\\\r\n] | \\[ntr\'\"\\] ) \'
 <YYINITIAL> "*"             { return crearToken(sym.MULTIPLICACION); }
 <YYINITIAL> "/"             { return crearToken(sym.DIVISION); }
 
-// Operadores relacionales (simbolos convencionales por confirmar)
+// Operadores relacionales
 <YYINITIAL> "<="            { return crearToken(sym.MENOR_IGUAL); }
 <YYINITIAL> ">="            { return crearToken(sym.MAYOR_IGUAL); }
 <YYINITIAL> "=="            { return crearToken(sym.IGUAL); }
@@ -112,8 +112,15 @@ CHAR = \' ( [^\'\\\r\n] | \\[ntr\'\"\\] ) \'
 // Asignacion
 <YYINITIAL> "Ͱ"             { return crearToken(sym.ASIGNACION); }
 
-
+// Agrupadores y delimitadores
+<YYINITIAL> "є"             { return crearToken(sym.PARENTESIS_ABRE); }
+<YYINITIAL> "э"             { return crearToken(sym.PARENTESIS_CIERRA); }
+<YYINITIAL> "¿"             { return crearToken(sym.BLOQUE_ABRE); }
+<YYINITIAL> "?"             { return crearToken(sym.BLOQUE_CIERRA); }
+<YYINITIAL> "ʃ"             { return crearToken(sym.CORCHETE_ABRE); }
+<YYINITIAL> "ʅ"             { return crearToken(sym.CORCHETE_CIERRA); }
 <YYINITIAL> "»"             { return crearToken(sym.FIN_EXPRESION); }
+<YYINITIAL> ","             { return crearToken(sym.COMA); }
 
 // Ignorar espacios y saltos de linea.
 <YYINITIAL> {ESPACIOS}       { /* Omitir. */ }
