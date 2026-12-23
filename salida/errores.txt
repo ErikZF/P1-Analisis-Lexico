@@ -1,0 +1,4 @@
+ERROR LEXICO - Linea: 5, Columna: 13 Caracter no reconocido: @.
+ERROR LEXICO - Linea: 11, Columna: 19 Cadena de texto sin cerrar antes del fin de linea.
+ERROR LEXICO - Linea: 17, Columna: 16 Caracter no reconocido: #.
+ERROR LEXICO - Linea: 20, Columna: 1 Comentario multilinea sin cerrar al final del archivo.

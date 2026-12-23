@@ -1,0 +1,8 @@
+| Prueba no estructurada: tokens validos en orden libre
+++ -- // + - * / pot mod
+<= >= == != < >
+λ θ Σ Ͱ » , :
+є э ¿ ? ʃ ʅ
+0 12.0 42 0.0 12.75 true false 'x' '\n' "cadena corta"
+glob loc gift coal navidad if elif else loop exit when end switch case default break return show get
+int float bool char string variable_1 _aux2

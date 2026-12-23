@@ -76,15 +76,15 @@ public class Lexer implements java_cup.runtime.Scanner {
   private static final String ZZ_CMAP_BLOCKS_PACKED_0 =
     "\11\0\1\1\1\2\1\0\1\1\1\3\22\0\1\1"+
     "\1\4\1\5\4\0\1\6\2\0\1\7\1\10\1\11"+
-    "\1\12\1\13\1\14\1\15\11\16\2\0\1\17\1\20"+
-    "\1\21\1\22\1\0\32\23\1\0\1\24\2\0\1\23"+
-    "\1\0\1\25\1\26\1\27\1\30\1\31\1\32\1\33"+
-    "\1\34\1\35\1\23\1\36\1\37\1\40\1\41\1\42"+
-    "\1\43\1\23\1\44\1\45\1\46\1\47\1\50\1\51"+
-    "\1\52\2\23\1\0\1\53\44\0\1\54\31\0\1\55"+
-    "\3\0\1\56\u01c3\0\1\57\1\0\1\60\352\0\1\61"+
-    "\62\0\1\62\24\0\1\63\2\0\1\64\221\0\1\65"+
-    "\6\0\1\66\253\0";
+    "\1\12\1\13\1\14\1\15\11\16\1\17\1\0\1\20"+
+    "\1\21\1\22\1\23\1\0\32\24\1\0\1\25\2\0"+
+    "\1\24\1\0\1\26\1\27\1\30\1\31\1\32\1\33"+
+    "\1\34\1\35\1\36\1\24\1\37\1\40\1\41\1\42"+
+    "\1\43\1\44\1\24\1\45\1\46\1\47\1\50\1\51"+
+    "\1\52\1\53\2\24\1\0\1\54\44\0\1\55\31\0"+
+    "\1\56\3\0\1\57\u01c3\0\1\60\1\0\1\61\352\0"+
+    "\1\62\62\0\1\63\24\0\1\64\2\0\1\65\221\0"+
+    "\1\66\6\0\1\67\253\0";
 
   private static int [] zzUnpackcmap_blocks() {
     int [] result = new int[1280];
@@ -112,19 +112,20 @@ public class Lexer implements java_cup.runtime.Scanner {
 
   private static final String ZZ_ACTION_PACKED_0 =
     "\4\0\1\1\2\2\1\1\1\3\1\1\1\4\1\5"+
-    "\1\6\1\7\1\10\2\11\1\12\1\1\1\13\1\14"+
-    "\17\15\1\2\1\16\1\17\1\20\1\21\1\22\1\23"+
-    "\1\24\1\25\1\26\1\27\1\30\1\31\2\32\1\33"+
-    "\1\0\1\34\1\35\1\36\1\35\1\37\2\0\1\40"+
-    "\1\41\1\42\2\0\1\43\1\44\1\45\14\15\1\46"+
-    "\13\15\1\31\1\47\1\50\6\15\1\51\3\15\1\52"+
-    "\2\15\1\53\1\54\1\15\1\55\1\15\1\56\6\15"+
-    "\1\57\1\15\1\60\1\61\1\62\1\63\1\64\1\15"+
-    "\1\65\1\66\1\67\2\15\1\70\2\15\1\71\1\72"+
-    "\1\73\1\74\5\15\1\75\1\76\1\77\1\100";
+    "\1\6\1\7\1\10\2\11\1\12\1\13\1\1\1\14"+
+    "\1\15\20\16\1\2\1\17\1\20\1\21\1\22\1\23"+
+    "\1\24\1\25\1\26\1\27\1\30\1\31\1\32\2\33"+
+    "\1\34\1\0\1\35\1\36\1\37\1\36\1\40\2\0"+
+    "\1\41\1\42\1\43\1\0\1\44\1\45\1\46\16\16"+
+    "\1\47\13\16\1\32\1\50\1\51\10\16\1\52\3\16"+
+    "\1\53\2\16\1\54\1\55\1\16\1\56\1\16\1\57"+
+    "\6\16\1\0\1\60\1\16\1\61\1\62\1\63\1\16"+
+    "\1\64\1\65\1\66\1\16\1\67\1\70\1\71\2\16"+
+    "\1\72\2\16\1\73\1\74\1\75\1\16\1\76\6\16"+
+    "\1\77\1\100\1\101\1\102\1\103";
 
   private static int [] zzUnpackAction() {
-    int [] result = new int[149];
+    int [] result = new int[160];
     int offset = 0;
     offset = zzUnpackAction(ZZ_ACTION_PACKED_0, offset, result);
     return result;
@@ -149,28 +150,29 @@ public class Lexer implements java_cup.runtime.Scanner {
   private static final int [] ZZ_ROWMAP = zzUnpackRowMap();
 
   private static final String ZZ_ROWMAP_PACKED_0 =
-    "\0\0\0\67\0\156\0\245\0\334\0\334\0\u0113\0\u014a"+
-    "\0\334\0\u0181\0\334\0\u01b8\0\334\0\u01ef\0\u0226\0\u025d"+
-    "\0\u0294\0\u02cb\0\u0302\0\u0339\0\334\0\u0370\0\u03a7\0\u03de"+
-    "\0\u0415\0\u044c\0\u0483\0\u04ba\0\u04f1\0\u0528\0\u055f\0\u0596"+
-    "\0\u05cd\0\u0604\0\u063b\0\u0672\0\u06a9\0\334\0\334\0\334"+
-    "\0\334\0\334\0\334\0\334\0\334\0\334\0\334\0\334"+
-    "\0\u06e0\0\334\0\u0717\0\334\0\u074e\0\u0785\0\334\0\u07bc"+
-    "\0\u07f3\0\334\0\u082a\0\u0861\0\334\0\334\0\334\0\u0898"+
-    "\0\u08cf\0\334\0\334\0\334\0\u0906\0\u093d\0\u0974\0\u09ab"+
-    "\0\u09e2\0\u0a19\0\u0a50\0\u0a87\0\u0abe\0\u0af5\0\u0b2c\0\u0b63"+
-    "\0\u0370\0\u0b9a\0\u0bd1\0\u0c08\0\u0c3f\0\u0c76\0\u0cad\0\u0ce4"+
-    "\0\u0d1b\0\u0d52\0\u0d89\0\u0dc0\0\334\0\334\0\u08cf\0\u0df7"+
-    "\0\u0e2e\0\u0e65\0\u0e9c\0\u0ed3\0\u0f0a\0\u0370\0\u0f41\0\u0f78"+
-    "\0\u0faf\0\u0370\0\u0fe6\0\u101d\0\u0370\0\u0370\0\u1054\0\u0370"+
-    "\0\u108b\0\u0370\0\u10c2\0\u10f9\0\u1130\0\u1167\0\u119e\0\u11d5"+
-    "\0\u0370\0\u120c\0\u0370\0\u0370\0\u0370\0\u0370\0\u0370\0\u1243"+
-    "\0\u0370\0\u0370\0\u0370\0\u127a\0\u12b1\0\u0370\0\u12e8\0\u131f"+
-    "\0\u0370\0\u0370\0\u0370\0\u0370\0\u1356\0\u138d\0\u13c4\0\u13fb"+
-    "\0\u1432\0\u0370\0\u0370\0\u0370\0\u0370";
+    "\0\0\0\70\0\160\0\250\0\340\0\340\0\u0118\0\u0150"+
+    "\0\340\0\u0188\0\340\0\u01c0\0\340\0\u01f8\0\u0230\0\u0268"+
+    "\0\u02a0\0\340\0\u02d8\0\u0310\0\u0348\0\340\0\u0380\0\u03b8"+
+    "\0\u03f0\0\u0428\0\u0460\0\u0498\0\u04d0\0\u0508\0\u0540\0\u0578"+
+    "\0\u05b0\0\u05e8\0\u0620\0\u0658\0\u0690\0\u06c8\0\u0700\0\340"+
+    "\0\340\0\340\0\340\0\340\0\340\0\340\0\340\0\340"+
+    "\0\340\0\340\0\u0738\0\340\0\u0770\0\340\0\u07a8\0\u07e0"+
+    "\0\340\0\u0818\0\u0850\0\340\0\u0888\0\u08c0\0\340\0\340"+
+    "\0\340\0\u08f8\0\340\0\340\0\340\0\u0930\0\u0968\0\u09a0"+
+    "\0\u09d8\0\u0a10\0\u0a48\0\u0a80\0\u0ab8\0\u0af0\0\u0b28\0\u0b60"+
+    "\0\u0b98\0\u0bd0\0\u0c08\0\u0380\0\u0c40\0\u0c78\0\u0cb0\0\u0ce8"+
+    "\0\u0d20\0\u0d58\0\u0d90\0\u0dc8\0\u0e00\0\u0e38\0\u0e70\0\340"+
+    "\0\340\0\u0ea8\0\u0ee0\0\u0f18\0\u0f50\0\u0f88\0\u0fc0\0\u0ff8"+
+    "\0\u1030\0\u1068\0\u0380\0\u10a0\0\u10d8\0\u1110\0\u0380\0\u1148"+
+    "\0\u1180\0\u0380\0\u0380\0\u11b8\0\u0380\0\u11f0\0\u0380\0\u1228"+
+    "\0\u1260\0\u1298\0\u12d0\0\u1308\0\u1340\0\u0ea8\0\u0380\0\u1378"+
+    "\0\u0380\0\u0380\0\u0380\0\u13b0\0\u0380\0\u0380\0\u0380\0\u13e8"+
+    "\0\u0380\0\u0380\0\u0380\0\u1420\0\u1458\0\u0380\0\u1490\0\u14c8"+
+    "\0\u0380\0\u0380\0\u0380\0\u1500\0\u0380\0\u1538\0\u1570\0\u15a8"+
+    "\0\u15e0\0\u1618\0\u1650\0\u0380\0\u0380\0\u0380\0\u0380\0\u0380";
 
   private static int [] zzUnpackRowMap() {
-    int [] result = new int[149];
+    int [] result = new int[160];
     int offset = 0;
     offset = zzUnpackRowMap(ZZ_ROWMAP_PACKED_0, offset, result);
     return result;
@@ -195,95 +197,103 @@ public class Lexer implements java_cup.runtime.Scanner {
   private static final String ZZ_TRANS_PACKED_0 =
     "\1\5\2\6\1\7\1\10\1\11\1\12\1\13\1\14"+
     "\1\15\1\16\1\5\1\17\1\20\1\21\1\22\1\23"+
-    "\1\24\1\25\1\26\1\5\1\26\1\27\1\30\1\26"+
-    "\1\31\1\32\1\33\1\26\1\34\1\26\1\35\1\36"+
-    "\1\37\1\26\1\40\1\41\1\42\1\43\2\26\1\44"+
-    "\1\26\1\45\1\46\1\47\1\50\1\51\1\52\1\53"+
-    "\1\54\1\55\1\56\1\57\1\60\2\61\1\62\1\63"+
-    "\1\61\1\64\16\61\1\65\42\61\4\66\1\67\62\66"+
-    "\2\70\1\67\1\71\63\70\71\0\1\6\104\0\1\72"+
-    "\46\0\2\73\2\0\2\73\1\0\15\73\1\74\42\73"+
-    "\10\0\1\75\70\0\1\76\70\0\1\77\65\0\1\100"+
-    "\66\0\1\101\1\0\2\21\70\0\1\102\66\0\1\103"+
-    "\66\0\1\104\63\0\2\26\4\0\1\26\1\0\26\26"+
-    "\31\0\2\26\4\0\1\26\1\0\15\26\1\105\1\26"+
-    "\1\106\6\26\31\0\2\26\4\0\1\26\1\0\7\26"+
-    "\1\107\5\26\1\110\10\26\31\0\2\26\4\0\1\26"+
-    "\1\0\12\26\1\111\1\26\1\112\10\26\1\113\31\0"+
-    "\2\26\4\0\1\26\1\0\1\114\11\26\1\115\13\26"+
-    "\31\0\2\26\4\0\1\26\1\0\4\26\1\116\3\26"+
-    "\1\117\1\26\1\120\13\26\31\0\2\26\4\0\1\26"+
-    "\1\0\5\26\1\121\6\26\1\122\11\26\31\0\2\26"+
-    "\4\0\1\26\1\0\15\26\1\123\10\26\31\0\2\26"+
-    "\4\0\1\26\1\0\15\26\1\124\10\26\31\0\2\26"+
-    "\4\0\1\26\1\0\1\125\25\26\31\0\2\26\4\0"+
-    "\1\26\1\0\15\26\1\126\10\26\31\0\2\26\4\0"+
-    "\1\26\1\0\4\26\1\127\21\26\31\0\2\26\4\0"+
-    "\1\26\1\0\7\26\1\130\11\26\1\131\2\26\1\132"+
-    "\1\26\31\0\2\26\4\0\1\26\1\0\17\26\1\133"+
-    "\6\26\31\0\2\26\4\0\1\26\1\0\7\26\1\134"+
-    "\16\26\14\0\2\45\2\0\63\45\2\61\2\0\1\61"+
-    "\1\0\16\61\1\0\42\61\2\0\1\62\64\0\2\135"+
-    "\2\0\63\135\4\66\1\0\62\66\2\70\2\0\63\70"+
-    "\2\0\1\67\72\0\1\136\65\0\2\73\15\0\1\73"+
-    "\14\0\1\73\2\0\1\73\1\0\1\73\35\0\2\137"+
-    "\65\0\1\101\1\137\65\0\2\26\4\0\1\26\1\0"+
-    "\15\26\1\140\10\26\31\0\2\26\4\0\1\26\1\0"+
-    "\4\26\1\141\21\26\31\0\2\26\4\0\1\26\1\0"+
-    "\1\142\25\26\31\0\2\26\4\0\1\26\1\0\1\143"+
-    "\25\26\31\0\2\26\4\0\1\26\1\0\10\26\1\144"+
-    "\7\26\1\145\5\26\31\0\2\26\4\0\1\26\1\0"+
-    "\3\26\1\146\22\26\31\0\2\26\4\0\1\26\1\0"+
-    "\10\26\1\147\15\26\31\0\2\26\4\0\1\26\1\0"+
-    "\12\26\1\150\13\26\31\0\2\26\4\0\1\26\1\0"+
-    "\15\26\1\151\10\26\31\0\2\26\4\0\1\26\1\0"+
-    "\21\26\1\152\4\26\31\0\2\26\4\0\1\26\1\0"+
-    "\5\26\1\153\20\26\31\0\2\26\4\0\1\26\1\0"+
-    "\15\26\1\154\10\26\31\0\2\26\4\0\1\26\1\0"+
-    "\21\26\1\155\4\26\31\0\2\26\4\0\1\26\1\0"+
-    "\2\26\1\156\12\26\1\157\10\26\31\0\2\26\4\0"+
-    "\1\26\1\0\3\26\1\160\22\26\31\0\2\26\4\0"+
-    "\1\26\1\0\23\26\1\161\2\26\31\0\2\26\4\0"+
-    "\1\26\1\0\21\26\1\162\4\26\31\0\2\26\4\0"+
-    "\1\26\1\0\21\26\1\163\4\26\31\0\2\26\4\0"+
-    "\1\26\1\0\15\26\1\164\10\26\31\0\2\26\4\0"+
-    "\1\26\1\0\17\26\1\165\6\26\31\0\2\26\4\0"+
-    "\1\26\1\0\10\26\1\166\15\26\31\0\2\26\4\0"+
-    "\1\26\1\0\22\26\1\167\3\26\31\0\2\26\4\0"+
-    "\1\26\1\0\4\26\1\170\21\26\31\0\2\26\4\0"+
-    "\1\26\1\0\12\26\1\171\13\26\31\0\2\26\4\0"+
-    "\1\26\1\0\1\172\25\26\31\0\2\26\4\0\1\26"+
-    "\1\0\17\26\1\173\6\26\31\0\2\26\4\0\1\26"+
-    "\1\0\12\26\1\174\13\26\31\0\2\26\4\0\1\26"+
-    "\1\0\5\26\1\175\20\26\31\0\2\26\4\0\1\26"+
-    "\1\0\4\26\1\176\21\26\31\0\2\26\4\0\1\26"+
-    "\1\0\21\26\1\177\4\26\31\0\2\26\4\0\1\26"+
-    "\1\0\20\26\1\167\5\26\31\0\2\26\4\0\1\26"+
-    "\1\0\1\200\25\26\31\0\2\26\4\0\1\26\1\0"+
-    "\21\26\1\201\4\26\31\0\2\26\4\0\1\26\1\0"+
-    "\1\26\1\202\24\26\31\0\2\26\4\0\1\26\1\0"+
-    "\16\26\1\203\7\26\31\0\2\26\4\0\1\26\1\0"+
-    "\10\26\1\204\15\26\31\0\2\26\4\0\1\26\1\0"+
-    "\22\26\1\205\3\26\31\0\2\26\4\0\1\26\1\0"+
-    "\24\26\1\206\1\26\31\0\2\26\4\0\1\26\1\0"+
-    "\10\26\1\207\15\26\31\0\2\26\4\0\1\26\1\0"+
-    "\21\26\1\210\4\26\31\0\2\26\4\0\1\26\1\0"+
-    "\4\26\1\211\21\26\31\0\2\26\4\0\1\26\1\0"+
-    "\14\26\1\212\11\26\31\0\2\26\4\0\1\26\1\0"+
-    "\11\26\1\213\14\26\31\0\2\26\4\0\1\26\1\0"+
-    "\21\26\1\214\4\26\31\0\2\26\4\0\1\26\1\0"+
-    "\3\26\1\215\22\26\31\0\2\26\4\0\1\26\1\0"+
-    "\17\26\1\216\6\26\31\0\2\26\4\0\1\26\1\0"+
-    "\14\26\1\217\11\26\31\0\2\26\4\0\1\26\1\0"+
-    "\2\26\1\220\23\26\31\0\2\26\4\0\1\26\1\0"+
-    "\1\221\25\26\31\0\2\26\4\0\1\26\1\0\14\26"+
-    "\1\222\11\26\31\0\2\26\4\0\1\26\1\0\6\26"+
-    "\1\223\17\26\31\0\2\26\4\0\1\26\1\0\7\26"+
-    "\1\224\16\26\31\0\2\26\4\0\1\26\1\0\3\26"+
-    "\1\225\22\26\14\0";
+    "\1\24\1\25\1\26\1\27\1\5\1\27\1\30\1\31"+
+    "\1\32\1\33\1\34\1\35\1\27\1\36\1\27\1\37"+
+    "\1\40\1\41\1\27\1\42\1\43\1\44\1\45\2\27"+
+    "\1\46\1\27\1\47\1\50\1\51\1\52\1\53\1\54"+
+    "\1\55\1\56\1\57\1\60\1\61\1\62\2\63\1\64"+
+    "\1\65\1\63\1\66\17\63\1\67\42\63\4\70\1\71"+
+    "\63\70\2\72\1\71\1\73\64\72\72\0\1\6\106\0"+
+    "\1\74\46\0\2\75\2\0\2\75\1\0\16\75\1\76"+
+    "\42\75\10\0\1\77\71\0\1\100\71\0\1\101\66\0"+
+    "\1\102\67\0\1\102\1\0\2\21\72\0\1\103\67\0"+
+    "\1\104\67\0\1\105\63\0\2\27\5\0\1\27\1\0"+
+    "\26\27\31\0\2\27\5\0\1\27\1\0\15\27\1\106"+
+    "\1\27\1\107\6\27\31\0\2\27\5\0\1\27\1\0"+
+    "\1\110\6\27\1\111\5\27\1\112\10\27\31\0\2\27"+
+    "\5\0\1\27\1\0\4\27\1\113\21\27\31\0\2\27"+
+    "\5\0\1\27\1\0\12\27\1\114\1\27\1\115\10\27"+
+    "\1\116\31\0\2\27\5\0\1\27\1\0\1\117\11\27"+
+    "\1\120\13\27\31\0\2\27\5\0\1\27\1\0\4\27"+
+    "\1\121\3\27\1\122\1\27\1\123\13\27\31\0\2\27"+
+    "\5\0\1\27\1\0\5\27\1\124\6\27\1\125\11\27"+
+    "\31\0\2\27\5\0\1\27\1\0\15\27\1\126\10\27"+
+    "\31\0\2\27\5\0\1\27\1\0\15\27\1\127\10\27"+
+    "\31\0\2\27\5\0\1\27\1\0\1\130\25\27\31\0"+
+    "\2\27\5\0\1\27\1\0\15\27\1\131\10\27\31\0"+
+    "\2\27\5\0\1\27\1\0\4\27\1\132\21\27\31\0"+
+    "\2\27\5\0\1\27\1\0\7\27\1\133\11\27\1\134"+
+    "\2\27\1\135\1\27\31\0\2\27\5\0\1\27\1\0"+
+    "\17\27\1\136\6\27\31\0\2\27\5\0\1\27\1\0"+
+    "\7\27\1\137\16\27\14\0\2\47\2\0\64\47\2\63"+
+    "\2\0\1\63\1\0\17\63\1\0\42\63\2\0\1\64"+
+    "\65\0\2\140\2\0\64\140\4\70\1\0\63\70\2\72"+
+    "\2\0\64\72\2\0\1\71\73\0\1\141\66\0\2\75"+
+    "\16\0\1\75\14\0\1\75\2\0\1\75\1\0\1\75"+
+    "\35\0\2\142\66\0\2\27\5\0\1\27\1\0\15\27"+
+    "\1\143\10\27\31\0\2\27\5\0\1\27\1\0\4\27"+
+    "\1\144\21\27\31\0\2\27\5\0\1\27\1\0\20\27"+
+    "\1\145\5\27\31\0\2\27\5\0\1\27\1\0\1\146"+
+    "\25\27\31\0\2\27\5\0\1\27\1\0\1\147\25\27"+
+    "\31\0\2\27\5\0\1\27\1\0\5\27\1\150\20\27"+
+    "\31\0\2\27\5\0\1\27\1\0\10\27\1\151\7\27"+
+    "\1\152\5\27\31\0\2\27\5\0\1\27\1\0\3\27"+
+    "\1\153\22\27\31\0\2\27\5\0\1\27\1\0\10\27"+
+    "\1\154\15\27\31\0\2\27\5\0\1\27\1\0\12\27"+
+    "\1\155\13\27\31\0\2\27\5\0\1\27\1\0\15\27"+
+    "\1\156\10\27\31\0\2\27\5\0\1\27\1\0\21\27"+
+    "\1\157\4\27\31\0\2\27\5\0\1\27\1\0\5\27"+
+    "\1\160\20\27\31\0\2\27\5\0\1\27\1\0\15\27"+
+    "\1\161\10\27\31\0\2\27\5\0\1\27\1\0\21\27"+
+    "\1\162\4\27\31\0\2\27\5\0\1\27\1\0\2\27"+
+    "\1\163\12\27\1\164\10\27\31\0\2\27\5\0\1\27"+
+    "\1\0\3\27\1\165\22\27\31\0\2\27\5\0\1\27"+
+    "\1\0\23\27\1\166\2\27\31\0\2\27\5\0\1\27"+
+    "\1\0\21\27\1\167\4\27\31\0\2\27\5\0\1\27"+
+    "\1\0\21\27\1\170\4\27\31\0\2\27\5\0\1\27"+
+    "\1\0\15\27\1\171\10\27\31\0\2\27\5\0\1\27"+
+    "\1\0\17\27\1\172\6\27\31\0\2\27\5\0\1\27"+
+    "\1\0\10\27\1\173\15\27\31\0\2\27\5\0\1\27"+
+    "\1\0\22\27\1\174\3\27\31\0\2\27\5\0\1\27"+
+    "\1\0\4\27\1\175\21\27\31\0\1\176\1\142\66\0"+
+    "\2\27\5\0\1\27\1\0\12\27\1\177\13\27\31\0"+
+    "\2\27\5\0\1\27\1\0\1\200\25\27\31\0\2\27"+
+    "\5\0\1\27\1\0\4\27\1\201\21\27\31\0\2\27"+
+    "\5\0\1\27\1\0\17\27\1\202\6\27\31\0\2\27"+
+    "\5\0\1\27\1\0\12\27\1\203\13\27\31\0\2\27"+
+    "\5\0\1\27\1\0\1\204\25\27\31\0\2\27\5\0"+
+    "\1\27\1\0\5\27\1\205\20\27\31\0\2\27\5\0"+
+    "\1\27\1\0\4\27\1\206\21\27\31\0\2\27\5\0"+
+    "\1\27\1\0\21\27\1\207\4\27\31\0\2\27\5\0"+
+    "\1\27\1\0\20\27\1\174\5\27\31\0\2\27\5\0"+
+    "\1\27\1\0\1\210\25\27\31\0\2\27\5\0\1\27"+
+    "\1\0\21\27\1\211\4\27\31\0\2\27\5\0\1\27"+
+    "\1\0\1\27\1\212\24\27\31\0\2\27\5\0\1\27"+
+    "\1\0\16\27\1\213\7\27\31\0\2\27\5\0\1\27"+
+    "\1\0\10\27\1\214\15\27\31\0\2\27\5\0\1\27"+
+    "\1\0\22\27\1\215\3\27\31\0\2\27\5\0\1\27"+
+    "\1\0\24\27\1\216\1\27\31\0\2\27\5\0\1\27"+
+    "\1\0\10\27\1\217\15\27\31\0\2\27\5\0\1\27"+
+    "\1\0\21\27\1\220\4\27\31\0\2\27\5\0\1\27"+
+    "\1\0\4\27\1\221\21\27\31\0\2\27\5\0\1\27"+
+    "\1\0\14\27\1\222\11\27\31\0\2\27\5\0\1\27"+
+    "\1\0\11\27\1\223\14\27\31\0\2\27\5\0\1\27"+
+    "\1\0\22\27\1\224\3\27\31\0\2\27\5\0\1\27"+
+    "\1\0\21\27\1\225\4\27\31\0\2\27\5\0\1\27"+
+    "\1\0\3\27\1\226\22\27\31\0\2\27\5\0\1\27"+
+    "\1\0\17\27\1\227\6\27\31\0\2\27\5\0\1\27"+
+    "\1\0\14\27\1\230\11\27\31\0\2\27\5\0\1\27"+
+    "\1\0\2\27\1\231\23\27\31\0\2\27\5\0\1\27"+
+    "\1\0\12\27\1\232\13\27\31\0\2\27\5\0\1\27"+
+    "\1\0\1\233\25\27\31\0\2\27\5\0\1\27\1\0"+
+    "\14\27\1\234\11\27\31\0\2\27\5\0\1\27\1\0"+
+    "\6\27\1\235\17\27\31\0\2\27\5\0\1\27\1\0"+
+    "\7\27\1\236\16\27\31\0\2\27\5\0\1\27\1\0"+
+    "\21\27\1\237\4\27\31\0\2\27\5\0\1\27\1\0"+
+    "\3\27\1\240\22\27\14\0";
 
   private static int [] zzUnpacktrans() {
-    int [] result = new int[5225];
+    int [] result = new int[5768];
     int offset = 0;
     offset = zzUnpacktrans(ZZ_TRANS_PACKED_0, offset, result);
     return result;
@@ -327,12 +337,12 @@ public class Lexer implements java_cup.runtime.Scanner {
 
   private static final String ZZ_ATTRIBUTE_PACKED_0 =
     "\4\0\2\11\2\1\1\11\1\1\1\11\1\1\1\11"+
-    "\7\1\1\11\20\1\13\11\1\1\1\11\1\1\1\11"+
-    "\1\0\1\1\1\11\2\1\1\11\2\0\3\11\2\0"+
-    "\3\11\30\1\2\11\67\1";
+    "\4\1\1\11\3\1\1\11\21\1\13\11\1\1\1\11"+
+    "\1\1\1\11\1\0\1\1\1\11\2\1\1\11\2\0"+
+    "\3\11\1\0\3\11\32\1\2\11\34\1\1\0\42\1";
 
   private static int [] zzUnpackAttribute() {
-    int [] result = new int[149];
+    int [] result = new int[160];
     int offset = 0;
     offset = zzUnpackAttribute(ZZ_ATTRIBUTE_PACKED_0, offset, result);
     return result;
@@ -852,24 +862,24 @@ public class Lexer implements java_cup.runtime.Scanner {
             case YYINITIAL: {
               return crearToken(sym.EOF);
             }  // fall though
-            case 150: break;
+            case 161: break;
             case STRING: {
               registrarError(inicioLinea, inicioColumna, "Cadena de texto sin cerrar al final del archivo.");
         yybegin(YYINITIAL);
         return crearToken(sym.EOF);
             }  // fall though
-            case 151: break;
+            case 162: break;
             case COMENTARIO: {
               registrarError(inicioLinea, inicioColumna, "Comentario multilinea sin cerrar al final del archivo.");
         yybegin(YYINITIAL);
         return crearToken(sym.EOF);
             }  // fall though
-            case 152: break;
+            case 163: break;
             case PANICO: {
               yybegin(YYINITIAL);
         return crearToken(sym.EOF);
             }  // fall though
-            case 153: break;
+            case 164: break;
             default:
           { return new java_cup.runtime.Symbol(sym.EOF); }
         }
@@ -881,12 +891,12 @@ public class Lexer implements java_cup.runtime.Scanner {
     yybegin(PANICO);
             }
           // fall through
-          case 65: break;
+          case 68: break;
           case 2:
             { /* Omitir. */
             }
           // fall through
-          case 66: break;
+          case 69: break;
           case 3:
             { bufferString.setLength(0);
     inicioLinea = yyline + 1;
@@ -894,316 +904,331 @@ public class Lexer implements java_cup.runtime.Scanner {
     yybegin(STRING);
             }
           // fall through
-          case 67: break;
+          case 70: break;
           case 4:
             { return crearToken(sym.MULTIPLICACION);
             }
           // fall through
-          case 68: break;
+          case 71: break;
           case 5:
             { return crearToken(sym.SUMA);
             }
           // fall through
-          case 69: break;
+          case 72: break;
           case 6:
             { return crearToken(sym.COMA);
             }
           // fall through
-          case 70: break;
+          case 73: break;
           case 7:
             { return crearToken(sym.RESTA);
             }
           // fall through
-          case 71: break;
+          case 74: break;
           case 8:
             { return crearToken(sym.DIVISION);
             }
           // fall through
-          case 72: break;
+          case 75: break;
           case 9:
             { return crearToken(sym.LITERAL_ENTERO);
             }
           // fall through
-          case 73: break;
-          case 10:
-            { return crearToken(sym.MENOR);
-            }
-          // fall through
-          case 74: break;
-          case 11:
-            { return crearToken(sym.MAYOR);
-            }
-          // fall through
-          case 75: break;
-          case 12:
-            { return crearToken(sym.BLOQUE_CIERRA);
-            }
-          // fall through
           case 76: break;
-          case 13:
-            { return crearToken(sym.IDENTIFICADOR);
+          case 10:
+            { return crearToken(sym.DOS_PUNTOS);
             }
           // fall through
           case 77: break;
+          case 11:
+            { return crearToken(sym.MENOR);
+            }
+          // fall through
+          case 78: break;
+          case 12:
+            { return crearToken(sym.MAYOR);
+            }
+          // fall through
+          case 79: break;
+          case 13:
+            { return crearToken(sym.BLOQUE_CIERRA);
+            }
+          // fall through
+          case 80: break;
           case 14:
+            { return crearToken(sym.IDENTIFICADOR);
+            }
+          // fall through
+          case 81: break;
+          case 15:
             { inicioLinea = yyline + 1;
     inicioColumna = yycolumn + 1;
     yybegin(COMENTARIO);
             }
           // fall through
-          case 78: break;
-          case 15:
+          case 82: break;
+          case 16:
             { return crearToken(sym.FIN_EXPRESION);
             }
           // fall through
-          case 79: break;
-          case 16:
+          case 83: break;
+          case 17:
             { return crearToken(sym.BLOQUE_ABRE);
             }
           // fall through
-          case 80: break;
-          case 17:
+          case 84: break;
+          case 18:
             { return crearToken(sym.CORCHETE_ABRE);
             }
           // fall through
-          case 81: break;
-          case 18:
+          case 85: break;
+          case 19:
             { return crearToken(sym.CORCHETE_CIERRA);
             }
           // fall through
-          case 82: break;
-          case 19:
+          case 86: break;
+          case 20:
             { return crearToken(sym.ASIGNACION);
             }
           // fall through
-          case 83: break;
-          case 20:
+          case 87: break;
+          case 21:
             { return crearToken(sym.NEGACION);
             }
           // fall through
-          case 84: break;
-          case 21:
+          case 88: break;
+          case 22:
             { return crearToken(sym.DISYUNCION);
             }
           // fall through
-          case 85: break;
-          case 22:
+          case 89: break;
+          case 23:
             { return crearToken(sym.CONJUNCION);
             }
           // fall through
-          case 86: break;
-          case 23:
+          case 90: break;
+          case 24:
             { return crearToken(sym.PARENTESIS_CIERRA);
             }
           // fall through
-          case 87: break;
-          case 24:
+          case 91: break;
+          case 25:
             { return crearToken(sym.PARENTESIS_ABRE);
             }
           // fall through
-          case 88: break;
-          case 25:
+          case 92: break;
+          case 26:
             { bufferString.append(yytext());
             }
           // fall through
-          case 89: break;
-          case 26:
+          case 93: break;
+          case 27:
             { registrarError(inicioLinea, inicioColumna, "Cadena de texto sin cerrar antes del fin de linea.");
         yybegin(YYINITIAL);
             }
           // fall through
-          case 90: break;
-          case 27:
+          case 94: break;
+          case 28:
             { yybegin(YYINITIAL);
         return new Symbol(sym.LITERAL_CADENA, inicioLinea, inicioColumna, "\"" + bufferString.toString() + "\"");
             }
           // fall through
-          case 91: break;
-          case 28:
+          case 95: break;
+          case 29:
             { /* Se ignora */
             }
           // fall through
-          case 92: break;
-          case 29:
+          case 96: break;
+          case 30:
             { yybegin(YYINITIAL);
             }
           // fall through
-          case 93: break;
-          case 30:
+          case 97: break;
+          case 31:
             { /* Descartar el resto de la linea con error */
             }
           // fall through
-          case 94: break;
-          case 31:
+          case 98: break;
+          case 32:
             { return crearToken(sym.DIFERENTE);
             }
           // fall through
-          case 95: break;
-          case 32:
+          case 99: break;
+          case 33:
             { return crearToken(sym.INCREMENTO);
             }
           // fall through
-          case 96: break;
-          case 33:
+          case 100: break;
+          case 34:
             { return crearToken(sym.DECREMENTO);
             }
           // fall through
-          case 97: break;
-          case 34:
+          case 101: break;
+          case 35:
             { return crearToken(sym.DIVISION_ENTERA);
             }
           // fall through
-          case 98: break;
-          case 35:
+          case 102: break;
+          case 36:
             { return crearToken(sym.MENOR_IGUAL);
             }
           // fall through
-          case 99: break;
-          case 36:
+          case 103: break;
+          case 37:
             { return crearToken(sym.IGUAL);
             }
           // fall through
-          case 100: break;
-          case 37:
+          case 104: break;
+          case 38:
             { return crearToken(sym.MAYOR_IGUAL);
             }
           // fall through
-          case 101: break;
-          case 38:
+          case 105: break;
+          case 39:
             { return crearToken(sym.IF);
             }
           // fall through
-          case 102: break;
-          case 39:
+          case 106: break;
+          case 40:
             { return crearToken(sym.LITERAL_CARACTER);
             }
           // fall through
-          case 103: break;
-          case 40:
+          case 107: break;
+          case 41:
             { return crearToken(sym.LITERAL_FLOTANTE);
             }
           // fall through
-          case 104: break;
-          case 41:
+          case 108: break;
+          case 42:
             { return crearToken(sym.END);
             }
           // fall through
-          case 105: break;
-          case 42:
+          case 109: break;
+          case 43:
             { return crearToken(sym.GET);
             }
           // fall through
-          case 106: break;
-          case 43:
+          case 110: break;
+          case 44:
             { return crearToken(sym.TIPO_ENTERO);
             }
           // fall through
-          case 107: break;
-          case 44:
+          case 111: break;
+          case 45:
             { return crearToken(sym.LOC);
             }
           // fall through
-          case 108: break;
-          case 45:
+          case 112: break;
+          case 46:
             { return crearToken(sym.MODULO);
             }
           // fall through
-          case 109: break;
-          case 46:
+          case 113: break;
+          case 47:
             { return crearToken(sym.POTENCIA);
             }
           // fall through
-          case 110: break;
-          case 47:
+          case 114: break;
+          case 48:
             { return crearToken(sym.TIPO_BOOLEANO);
             }
           // fall through
-          case 111: break;
-          case 48:
-            { return crearToken(sym.TIPO_CARACTER);
-            }
-          // fall through
-          case 112: break;
-          case 49:
-            { return crearToken(sym.COAL);
-            }
-          // fall through
-          case 113: break;
-          case 50:
-            { return crearToken(sym.ELIF);
-            }
-          // fall through
-          case 114: break;
-          case 51:
-            { return crearToken(sym.ELSE);
-            }
-          // fall through
           case 115: break;
-          case 52:
-            { return crearToken(sym.EXIT);
+          case 49:
+            { return crearToken(sym.CASE);
             }
           // fall through
           case 116: break;
-          case 53:
-            { return crearToken(sym.GIFT);
+          case 50:
+            { return crearToken(sym.TIPO_CARACTER);
             }
           // fall through
           case 117: break;
-          case 54:
-            { return crearToken(sym.GLOB);
+          case 51:
+            { return crearToken(sym.COAL);
             }
           // fall through
           case 118: break;
-          case 55:
-            { return crearToken(sym.LOOP);
+          case 52:
+            { return crearToken(sym.ELIF);
             }
           // fall through
           case 119: break;
-          case 56:
-            { return crearToken(sym.SHOW);
+          case 53:
+            { return crearToken(sym.ELSE);
             }
           // fall through
           case 120: break;
-          case 57:
-            { return crearToken(sym.LITERAL_BOOLEANO);
+          case 54:
+            { return crearToken(sym.EXIT);
             }
           // fall through
           case 121: break;
-          case 58:
-            { return crearToken(sym.WHEN);
+          case 55:
+            { return crearToken(sym.GIFT);
             }
           // fall through
           case 122: break;
-          case 59:
-            { return crearToken(sym.BREAK);
+          case 56:
+            { return crearToken(sym.GLOB);
             }
           // fall through
           case 123: break;
-          case 60:
-            { return crearToken(sym.TIPO_FLOTANTE);
+          case 57:
+            { return crearToken(sym.LOOP);
             }
           // fall through
           case 124: break;
-          case 61:
-            { return crearToken(sym.RETURN);
+          case 58:
+            { return crearToken(sym.SHOW);
             }
           // fall through
           case 125: break;
-          case 62:
-            { return crearToken(sym.TIPO_CADENA);
+          case 59:
+            { return crearToken(sym.LITERAL_BOOLEANO);
             }
           // fall through
           case 126: break;
-          case 63:
-            { return crearToken(sym.SWITCH);
+          case 60:
+            { return crearToken(sym.WHEN);
             }
           // fall through
           case 127: break;
-          case 64:
-            { return crearToken(sym.NAVIDAD);
+          case 61:
+            { return crearToken(sym.BREAK);
             }
           // fall through
           case 128: break;
+          case 62:
+            { return crearToken(sym.TIPO_FLOTANTE);
+            }
+          // fall through
+          case 129: break;
+          case 63:
+            { return crearToken(sym.RETURN);
+            }
+          // fall through
+          case 130: break;
+          case 64:
+            { return crearToken(sym.TIPO_CADENA);
+            }
+          // fall through
+          case 131: break;
+          case 65:
+            { return crearToken(sym.SWITCH);
+            }
+          // fall through
+          case 132: break;
+          case 66:
+            { return crearToken(sym.DEFAULT);
+            }
+          // fall through
+          case 133: break;
+          case 67:
+            { return crearToken(sym.NAVIDAD);
+            }
+          // fall through
+          case 134: break;
           default:
             zzScanError(ZZ_NO_MATCH);
         }

@@ -7,62 +7,65 @@
 public class sym {
   /* terminals */
   public static final int WHEN = 12;
-  public static final int SHOW = 18;
-  public static final int LITERAL_ENTERO = 25;
-  public static final int LITERAL_FLOTANTE = 26;
-  public static final int FIN_EXPRESION = 55;
-  public static final int PARENTESIS_CIERRA = 52;
-  public static final int DIFERENTE = 45;
-  public static final int RESTA = 31;
-  public static final int DIVISION_ENTERA = 34;
-  public static final int IDENTIFICADOR = 24;
-  public static final int IGUAL = 44;
+  public static final int SHOW = 21;
+  public static final int LITERAL_ENTERO = 28;
+  public static final int LITERAL_FLOTANTE = 29;
+  public static final int FIN_EXPRESION = 58;
+  public static final int PARENTESIS_CIERRA = 55;
+  public static final int DIFERENTE = 48;
+  public static final int CASE = 15;
+  public static final int DIVISION_ENTERA = 37;
+  public static final int RESTA = 34;
+  public static final int DOS_PUNTOS = 17;
+  public static final int IDENTIFICADOR = 27;
+  public static final int IGUAL = 47;
   public static final int COAL = 5;
-  public static final int BLOQUE_CIERRA = 50;
-  public static final int CORCHETE_CIERRA = 54;
-  public static final int TIPO_CARACTER = 22;
-  public static final int GET = 17;
+  public static final int BLOQUE_CIERRA = 53;
+  public static final int CORCHETE_CIERRA = 57;
+  public static final int TIPO_CARACTER = 25;
+  public static final int GET = 20;
   public static final int NAVIDAD = 6;
-  public static final int INCREMENTO = 37;
-  public static final int SUMA = 30;
+  public static final int INCREMENTO = 40;
+  public static final int SUMA = 33;
   public static final int LOOP = 10;
   public static final int EXIT = 11;
   public static final int IF = 7;
-  public static final int LITERAL_CARACTER = 28;
-  public static final int LITERAL_CADENA = 29;
+  public static final int LITERAL_CARACTER = 31;
+  public static final int LITERAL_CADENA = 32;
   public static final int EOF = 0;
-  public static final int RETURN = 16;
-  public static final int TIPO_ENTERO = 19;
-  public static final int DECREMENTO = 38;
+  public static final int RETURN = 19;
+  public static final int TIPO_ENTERO = 22;
+  public static final int DECREMENTO = 41;
   public static final int error = 1;
-  public static final int COMA = 56;
-  public static final int NEGACION = 48;
-  public static final int MODULO = 35;
-  public static final int MENOR = 40;
-  public static final int BREAK = 15;
-  public static final int ASIGNACION = 39;
+  public static final int COMA = 59;
+  public static final int NEGACION = 51;
+  public static final int MODULO = 38;
+  public static final int MENOR = 43;
+  public static final int BREAK = 18;
+  public static final int ASIGNACION = 42;
   public static final int SWITCH = 14;
-  public static final int MAYOR = 42;
-  public static final int POTENCIA = 36;
-  public static final int CORCHETE_ABRE = 53;
+  public static final int MAYOR = 45;
+  public static final int POTENCIA = 39;
+  public static final int CORCHETE_ABRE = 56;
   public static final int LOC = 3;
   public static final int ELSE = 9;
-  public static final int MAYOR_IGUAL = 43;
-  public static final int CONJUNCION = 46;
+  public static final int MAYOR_IGUAL = 46;
+  public static final int DEFAULT = 16;
+  public static final int CONJUNCION = 49;
   public static final int END = 13;
   public static final int GLOB = 2;
-  public static final int TIPO_BOOLEANO = 21;
-  public static final int DISYUNCION = 47;
-  public static final int MENOR_IGUAL = 41;
-  public static final int TIPO_CADENA = 23;
-  public static final int DIVISION = 33;
-  public static final int PARENTESIS_ABRE = 51;
+  public static final int TIPO_BOOLEANO = 24;
+  public static final int DISYUNCION = 50;
+  public static final int MENOR_IGUAL = 44;
+  public static final int TIPO_CADENA = 26;
+  public static final int DIVISION = 36;
+  public static final int PARENTESIS_ABRE = 54;
   public static final int GIFT = 4;
   public static final int ELIF = 8;
-  public static final int LITERAL_BOOLEANO = 27;
-  public static final int BLOQUE_ABRE = 49;
-  public static final int MULTIPLICACION = 32;
-  public static final int TIPO_FLOTANTE = 20;
+  public static final int LITERAL_BOOLEANO = 30;
+  public static final int BLOQUE_ABRE = 52;
+  public static final int MULTIPLICACION = 35;
+  public static final int TIPO_FLOTANTE = 23;
   public static final String[] terminalNames = new String[] {
   "EOF",
   "error",
@@ -79,6 +82,9 @@ public class sym {
   "WHEN",
   "END",
   "SWITCH",
+  "CASE",
+  "DEFAULT",
+  "DOS_PUNTOS",
   "BREAK",
   "RETURN",
   "GET",

@@ -1,0 +1,20 @@
+| Comentario de una linea
+¡ Comentario multilinea
+  de prueba !
+
+glob int contador Ͱ 0 »
+glob float pi Ͱ 3.14 »
+glob float cero Ͱ 0.0 »
+glob bool activo Ͱ true »
+glob char letra Ͱ 'a' »
+glob string msg Ͱ "Hola \"Navidad\"" »
+
+gift int sumar є int a, int b э ¿
+    loc int res Ͱ a + b »
+    return res »
+?
+
+coal navidad є э ¿
+    show є msg э »
+    get є letra э »
+?

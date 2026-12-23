@@ -1,0 +1,24 @@
+coal navidad є э ¿
+    loc int mat ʃ 2 ʅ ʃ 2 ʅ Ͱ ¿ 1, 2, 3, 4 ? »
+    loc bool ok Ͱ є ʃ 5 ʅ <= ʃ 10 ʅ э λ є ʃ 2 ʅ != ʃ 3 ʅ э θ Σ є false э »
+
+    if є ʃ 5 ʅ > ʃ 3 ʅ э ¿
+        show є ok э »
+    ? elif є ʃ 5 ʅ >= ʃ 5 ʅ э ¿
+        show є 1 э »
+    ? else ¿
+        loc bool eq Ͱ ʃ 1 ʅ == ʃ 1 ʅ »
+    ?
+
+    loop
+        ++contador »
+        exit when ʃ contador ʅ == ʃ 3 ʅ »
+    end loop »
+
+    switch є contador э ¿
+        case 1:
+            break »
+        default:
+            break »
+    ?
+?

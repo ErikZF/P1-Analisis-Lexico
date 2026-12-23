@@ -1,0 +1,21 @@
+| Linea valida inicial
+loc int x Ͱ 10 »
+
+| Error 1: caracter invalido (@), Modo Panico descarta el resto de la linea
+loc int y Ͱ @ 999 + 5 »
+
+| Linea valida tras recuperacion
+loc float z Ͱ 2.5 »
+
+| Error 2: cadena sin cerrar antes del fin de linea
+loc string rota Ͱ "sin cierre
+
+| Linea valida tras cadena sin cerrar
+show є z э »
+
+| Error 3: caracter invalido (#)
+loc int malo Ͱ #valor »
+
+| Error 4: comentario multilinea sin cerrar al EOF
+¡ comentario abierto sin cierre
+loc int ignorado Ͱ 1 »
