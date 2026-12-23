@@ -49,7 +49,7 @@ COMENTARIO_LINEA = "|" [^\r\n]*
 
 // Patrones para enteros Y flotantes:
 ENTERO = 0 | [1-9][0-9]*
-FLOTANTE = 0\.0 | (0 | [1-9][0-9]*) \. [0-9]* [1-9]
+FLOTANTE = 0\.0 | (0 | [1-9][0-9]*) \. ([0-9]* [1-9] | 0 )  
 
 // Identificador:
 IDENTIFICADOR = [a-zA-Z_][a-zA-Z0-9_]*
@@ -71,9 +71,9 @@ CHAR = \' ( [^\'\\\r\n] | \\[ntr\'\"\\] ) \'
 <YYINITIAL> "loc"           { return crearToken(sym.LOC); }
 <YYINITIAL> "gift"          { return crearToken(sym.GIFT); }
 <YYINITIAL> "coal"          { return crearToken(sym.COAL); }
-<YYINITIAL> "navidad"          { return crearToken(sym.NAVIDAD); }
+<YYINITIAL> "navidad"       { return crearToken(sym.NAVIDAD); }
 
-<YYINITIAL> "if"          { return crearToken(sym.IF); }
+<YYINITIAL> "if"           { return crearToken(sym.IF); }
 <YYINITIAL> "elif"         { return crearToken(sym.ELIF); }
 <YYINITIAL> "else"         { return crearToken(sym.ELSE); }
 <YYINITIAL> "loop"         { return crearToken(sym.LOOP); }
@@ -81,6 +81,9 @@ CHAR = \' ( [^\'\\\r\n] | \\[ntr\'\"\\] ) \'
 <YYINITIAL> "when"         { return crearToken(sym.WHEN); }
 <YYINITIAL> "end"          { return crearToken(sym.END); }
 <YYINITIAL> "switch"       { return crearToken(sym.SWITCH); }
+<YYINITIAL> "case"         { return crearToken(sym.CASE); }
+<YYINITIAL> "default"      { return crearToken(sym.DEFAULT); }
+<YYINITIAL> ":"            { return crearToken(sym.DOS_PUNTOS); }
 <YYINITIAL> "break"        { return crearToken(sym.BREAK); }
 <YYINITIAL> "return"       { return crearToken(sym.RETURN); }
 
