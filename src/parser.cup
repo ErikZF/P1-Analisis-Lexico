@@ -14,6 +14,8 @@ terminal GLOB, LOC, GIFT, COAL, NAVIDAD;
 
 // Estructuras de control.
 terminal IF, ELIF, ELSE, LOOP, EXIT, WHEN, END, SWITCH;
+terminal CASE, DEFAULT;
+terminal DOS_PUNTOS;
 terminal BREAK, RETURN;
 
 // Entrada y salida.

@@ -39,15 +39,20 @@ public class Main {
                 Lexer lexer = new Lexer(reader);
                 Symbol token;
 
-                // Escribir el encabezado en consola y en el archivo.
-                String encabezado = "Tipo\tLexema\tLinea\tColumna";
+                // Escribir el encabezado alineado en consola y en el archivo.
+                String encabezado = String.format("%-22s %-30s %-8s %-8s", "TIPO", "LEXEMA", "LINEA", "COLUMNA");
+                String separador = "-".repeat(71);
+
                 System.out.println(encabezado);
+                System.out.println(separador);
                 writer.write(encabezado);
                 writer.newLine();
+                writer.write(separador);
+                writer.newLine();
 
-                // Recorrer los tokens hasta EOF y guardar la informacion de cada uno.
+                // Recorrer los tokens hasta EOF y guardar la informacion alineada de cada uno.
                 while ((token = lexer.next_token()).sym != sym.EOF) {
-                    String linea = String.format("%s\t%s\t%d\t%d",
+                    String linea = String.format("%-22s %-30s %-8d %-8d",
                             sym.terminalNames[token.sym], token.value, token.left, token.right);
                     System.out.println(linea);
                     writer.write(linea);
